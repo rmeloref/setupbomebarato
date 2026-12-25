@@ -1,5 +1,26 @@
 [
  {
+  "numero": 2,
+  "nome": "Fifine AM8",
+  "resumo": "Microfone de mesa que foca na sua voz, pra aula, reunião, live e jogo.",
+  "pontos": [
+   "Dinâmico: pega menos o barulho em volta que um condensador",
+   "Áudio nota 9 de 10 no teste do Tech4Gamers",
+   "Fica mudo com um toque, e o fone ligado nele não tem atraso",
+   "USB pra ligar direto no Windows, no Mac e no PlayStation 5, e XLR pra mesa de som"
+  ],
+  "defeito": "Os botões de girar são meio soltos e só funcionam no USB. Não funciona no Xbox, e o cabo XLR não vem junto.",
+  "img": "img/002-fifine-am8.png",
+  "alt": "Desenho em pixel art de um microfone preto de mesa, com luz colorida embaixo",
+  "lado": 180,
+  "lojas": [
+   {
+    "texto": "Ver no Mercado Livre",
+    "url": "https://meli.la/1PNB7Kc"
+   }
+  ]
+ },
+ {
   "numero": 1,
   "nome": "Logitech G203 LIGHTSYNC",
   "resumo": "Mouse com fio pra jogo e pro dia a dia, com resposta rápida e luz colorida.",
