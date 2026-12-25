@@ -16,9 +16,14 @@
   "lojas": [
    {
     "texto": "Ver no Mercado Livre",
-    "url": "https://meli.la/1PNB7Kc"
+    "url": "https://meli.la/1PNB7Kc",
+    "direto": "https://www.mercadolivre.com.br/p/MLB65453832"
    }
-  ]
+  ],
+  "desconto": {
+   "porcento": 28,
+   "em": "2026-12-25"
+  }
  },
  {
   "numero": 1,
@@ -37,8 +42,13 @@
   "lojas": [
    {
     "texto": "Ver no Mercado Livre",
-    "url": "https://meli.la/1Kq4Amf"
+    "url": "https://meli.la/1Kq4Amf",
+    "direto": "https://www.mercadolivre.com.br/p/MLB16211422"
    }
-  ]
+  ],
+  "desconto": {
+   "porcento": 43,
+   "em": "2026-12-25"
+  }
  }
 ]
