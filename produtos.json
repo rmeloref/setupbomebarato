@@ -15,6 +15,7 @@
   "lado": 180,
   "lojas": [
    {
+    "loja": "Mercado Livre",
     "texto": "Ver no Mercado Livre",
     "url": "https://meli.la/1PNB7Kc",
     "direto": "https://www.mercadolivre.com.br/p/MLB65453832"
@@ -41,14 +42,12 @@
   "lado": 140,
   "lojas": [
    {
-    "texto": "Ver no Mercado Livre",
-    "url": "https://meli.la/1Kq4Amf",
-    "direto": "https://www.mercadolivre.com.br/p/MLB16211422"
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B087CT8PWY?tag=setupbomebara-20",
+    "direto": ""
    }
   ],
-  "desconto": {
-   "porcento": 43,
-   "em": "2026-12-25"
-  }
+  "desconto": null
  }
 ]
