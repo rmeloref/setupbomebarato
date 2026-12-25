@@ -1,0 +1,23 @@
+[
+ {
+  "numero": 1,
+  "nome": "Logitech G203 LIGHTSYNC",
+  "resumo": "Mouse com fio pra jogo e pro dia a dia, com resposta rápida e luz colorida.",
+  "pontos": [
+   "1000 Hz: avisa o PC 8 vezes mais que um mouse de escritório comum",
+   "Atraso do clique excepcionalmente baixo, segundo o teste do RTINGS",
+   "Memória interna: o ajuste vai junto pra outro PC",
+   "6 botões programáveis, no Windows, no Mac e no Chromebook"
+  ],
+  "defeito": "O cabo é meio duro e, com 85 g, ele pesa mais que os ultraleves.",
+  "img": "img/001-g203.png",
+  "alt": "Desenho em pixel art do mouse visto de cima, preto, com luz verde e laranja",
+  "lado": 140,
+  "lojas": [
+   {
+    "texto": "Ver no Mercado Livre",
+    "url": "https://meli.la/1Kq4Amf"
+   }
+  ]
+ }
+]
