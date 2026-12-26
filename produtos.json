@@ -1,5 +1,29 @@
 [
  {
+  "numero": 4,
+  "nome": "Creative Pebble",
+  "resumo": "Par de caixinhas de som pro PC e o notebook, ligadas no USB, pra filme, aula, jogo e chamada.",
+  "pontos": [
+   "O som sai inclinado, a 45 graus, na direção do ouvido",
+   "Energia pelo USB do computador, sem ocupar tomada",
+   "Botão de volume na frente; cada caixinha tem menos de 12 cm",
+   "Escolhida pelo PCWorld como a melhor entre as caixas de PC baratas"
+  ],
+  "defeito": "Não tem Bluetooth: usa um cabo USB e um de fone (P2). O grave é leve, e o plástico brilhante da frente risca fácil.",
+  "img": "img/004-creative-pebble.png",
+  "alt": "Desenho em pixel art de duas caixinhas de som pretas e redondas, com o alto-falante cor de cobre virado pra cima",
+  "lado": 180,
+  "lojas": [
+   {
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B0791H74NT?tag=setupbomebara-20",
+    "direto": ""
+   }
+  ],
+  "desconto": null
+ },
+ {
   "numero": 3,
   "nome": "Logitech C920s",
   "resumo": "Webcam Full HD com tampa na lente, pra reunião, aula, live e chamada com a família.",
@@ -24,6 +48,7 @@
   "desconto": {
    "porcento": 50,
    "historico": false,
+   "raro": true,
    "em": "2026-12-26"
   }
  },
