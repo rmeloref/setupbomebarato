@@ -1,5 +1,33 @@
 [
  {
+  "numero": 3,
+  "nome": "Logitech C920s",
+  "resumo": "Webcam Full HD com tampa na lente, pra reunião, aula, live e chamada com a família.",
+  "pontos": [
+   "Full HD (1080p a 30 quadros por segundo), com lente de vidro",
+   "Ajusta a luz e o foco sozinha",
+   "Tampa de privacidade: baixou, a lente fica coberta",
+   "Prende no monitor, no notebook ou no tripé; funciona no Windows e no Mac"
+  ],
+  "defeito": "O microfone dela é só um quebra-galho e o ângulo é fixo, de 78 graus. O tripé não vem junto, e o plugue é USB comum (USB-A).",
+  "img": "img/003-c920s.png",
+  "alt": "Desenho em pixel art de uma webcam preta com tampa, presa em cima de um monitor",
+  "lado": 180,
+  "lojas": [
+   {
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B07K986YLL?tag=setupbomebara-20",
+    "direto": ""
+   }
+  ],
+  "desconto": {
+   "porcento": 50,
+   "historico": false,
+   "em": "2026-12-26"
+  }
+ },
+ {
   "numero": 2,
   "nome": "Fifine AM8",
   "resumo": "Microfone de mesa que foca na sua voz, pra aula, reunião, live e jogo.",
