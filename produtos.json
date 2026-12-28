@@ -1,5 +1,29 @@
 [
  {
+  "numero": 6,
+  "nome": "Razer BlackShark V2 X",
+  "resumo": "Headset com fio e microfone, leve, pra jogo, aula, reunião e música no PC, no videogame e no celular.",
+  "pontos": [
+   "O microfone não pegou TV, teclado nem música no teste do Tom's Hardware",
+   "Só 240 gramas, com espuma de memória",
+   "Concha fechada que abafa o barulho de fora, sem bateria",
+   "Gravação melhor que a do HyperX Cloud Alpha, segundo o RTINGS"
+  ],
+  "defeito": "O fio fica exposto do lado e a construção parece frágil, então pede cuidado na mochila. O microfone não sai, a ligação é pela entrada de fone (P2), e o RTINGS achou o grave e o agudo irregulares. Pelo microfone, pelo peso e pelo silêncio, compensa.",
+  "img": "img/006-blackshark-v2x.png",
+  "alt": "Desenho em pixel art de um headset preto com microfone e cabo verde",
+  "lado": 180,
+  "lojas": [
+   {
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B086PKMZ21?tag=setupbomebara-20",
+    "direto": ""
+   }
+  ],
+  "desconto": null
+ },
+ {
   "numero": 5,
   "nome": "Soundcore Space Q45",
   "resumo": "Fone de cabeça Bluetooth com cancelamento de ruído, pra trabalhar, estudar e ouvir música em lugar barulhento.",
@@ -74,12 +98,7 @@
     "direto": ""
    }
   ],
-  "desconto": {
-   "porcento": 50,
-   "historico": false,
-   "raro": true,
-   "em": "2026-12-26"
-  }
+  "desconto": null
  },
  {
   "numero": 2,
