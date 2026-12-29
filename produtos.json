@@ -1,5 +1,34 @@
 [
  {
+  "numero": 7,
+  "nome": "HyperX Alloy Core RGB",
+  "resumo": "Teclado com fio, completo e silencioso, no padrão brasileiro (ABNT2), pra aula, trabalho e jogo.",
+  "pontos": [
+   "Levou um banho de 120 ml de água em dois testes (WePC e Rock Paper Shotgun) e continuou funcionando",
+   "Teclas bem silenciosas, segundo o AU Review e o WePC",
+   "Botões só pra volume, pausa e pular música",
+   "Com cedilha, teclado numérico e letras que acendem"
+  ],
+  "defeito": "É de membrana, e não mecânico: a tecla é mais macia, e o RTINGS não indica pra jogo competitivo. Não tem programa pra mudar as cores, só os botões dele. O banho dos testes foi de água, e não de café ou refrigerante. Pelo silêncio e pela resistência, compensa.",
+  "img": "img/007-hyperx-alloy-core.png",
+  "alt": "Desenho em pixel art de um teclado preto com luzes coloridas e um copo derramando água em cima dele",
+  "lado": 206,
+  "lojas": [
+   {
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B07TV9B7Z3?tag=setupbomebara-20",
+    "direto": ""
+   }
+  ],
+  "desconto": {
+   "porcento": 55,
+   "historico": false,
+   "raro": false,
+   "em": "2026-12-29"
+  }
+ },
+ {
   "numero": 6,
   "nome": "Razer BlackShark V2 X",
   "resumo": "Headset com fio e microfone, leve, pra jogo, aula, reunião e música no PC, no videogame e no celular.",
@@ -45,12 +74,7 @@
     "direto": ""
    }
   ],
-  "desconto": {
-   "porcento": 26,
-   "historico": false,
-   "raro": false,
-   "em": "2026-12-27"
-  }
+  "desconto": null
  },
  {
   "numero": 4,
