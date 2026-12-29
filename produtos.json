@@ -9,7 +9,6 @@
    "Botões só pra volume, pausa e pular música",
    "Com cedilha, teclado numérico e letras que acendem"
   ],
-  "defeito": "É de membrana, e não mecânico: a tecla é mais macia, e o RTINGS achou ele fraco pra jogo. Não tem programa pra mudar as cores, só os botões dele. O banho dos testes foi de água, e não de café ou refrigerante. Pelo silêncio e pela resistência, compensa.",
   "img": "img/007-hyperx-alloy-core.png",
   "alt": "Desenho em pixel art de um teclado preto com luzes coloridas e um copo derramando água em cima dele",
   "lado": 206,
@@ -38,7 +37,6 @@
    "Concha fechada que abafa o barulho de fora, sem bateria",
    "Gravação melhor que a do HyperX Cloud Alpha, segundo o RTINGS"
   ],
-  "defeito": "O fio fica exposto do lado e a construção parece frágil, então pede cuidado na mochila. O microfone não sai, a ligação é pela entrada de fone (P2), e o RTINGS achou o grave e o agudo irregulares. Pelo microfone, pelo peso e pelo silêncio, compensa.",
   "img": "img/006-blackshark-v2x.png",
   "alt": "Desenho em pixel art de um headset preto com microfone e cabo verde",
   "lado": 180,
@@ -62,7 +60,6 @@
    "Mais confortável que o Sony XM5, segundo o RTINGS",
    "Fica ligado em dois aparelhos ao mesmo tempo e vem com cabo e estojo"
   ],
-  "defeito": "O BestReviews achou o agudo forte e o microfone mediano pra chamada. O agudo se ajusta no aplicativo, e pelo silêncio, pelo conforto e pela bateria, compensa.",
   "img": "img/005-soundcore-q45.png",
   "alt": "Desenho em pixel art de um fone de cabeça preto, com um anel prateado em cada lado",
   "lado": 180,
@@ -86,7 +83,6 @@
    "Botão de volume na frente; cada caixinha tem menos de 12 cm",
    "Escolhida pelo PCWorld como a melhor entre as caixas de PC baratas"
   ],
-  "defeito": "É com fio, sem Bluetooth: um cabo USB e um de fone (P2). O grave é leve, e o plástico brilhante da frente risca fácil. Pelo som, pelo tamanho e pelo preço, ainda assim compensa muito.",
   "img": "img/004-creative-pebble.png",
   "alt": "Desenho em pixel art de duas caixinhas de som pretas e redondas, com o alto-falante cor de cobre virado pra cima",
   "lado": 180,
@@ -110,7 +106,6 @@
    "Tampa de privacidade: baixou, a lente fica coberta",
    "Prende no monitor, no notebook ou no tripé; funciona no Windows e no Mac"
   ],
-  "defeito": "O microfone dela é só um quebra-galho e o ângulo é fixo, de 78 graus. O tripé não vem junto, e o plugue é USB comum (USB-A).",
   "img": "img/003-c920s.png",
   "alt": "Desenho em pixel art de uma webcam preta com tampa, presa em cima de um monitor",
   "lado": 180,
@@ -134,7 +129,6 @@
    "Fica mudo com um toque, e o fone ligado nele não tem atraso",
    "USB pra ligar direto no Windows, no Mac e no PlayStation 5, e XLR pra mesa de som"
   ],
-  "defeito": "Os botões de girar são meio soltos e só funcionam no USB. Não funciona no Xbox, e o cabo XLR não vem junto.",
   "img": "img/002-fifine-am8.png",
   "alt": "Desenho em pixel art de um microfone preto de mesa, com luz colorida embaixo",
   "lado": 180,
@@ -158,7 +152,6 @@
    "Memória interna: o ajuste vai junto pra outro PC",
    "6 botões programáveis, no Windows, no Mac e no Chromebook"
   ],
-  "defeito": "O cabo é meio duro e, com 85 g, ele pesa mais que os ultraleves.",
   "img": "img/001-g203.png",
   "alt": "Desenho em pixel art do mouse visto de cima, preto, com luz verde e laranja",
   "lado": 140,
