@@ -1,5 +1,28 @@
 [
  {
+  "numero": 8,
+  "nome": "Logitech Litra Glow",
+  "resumo": "Luz de vídeo com fio USB que prende no monitor ou no notebook, pra reunião, aula, live e gravação.",
+  "pontos": [
+   "Rosto mais natural que com um ring light simples, na comparação da CNN",
+   "Luz mais suave no olho que a do ring light, segundo o T3",
+   "5 níveis de brilho e 5 tons, do quente ao frio, nos botões ou no programa",
+   "9 cm, 177 g com o suporte, e liga no USB, sem ocupar tomada"
+  ],
+  "img": "img/008-litra-glow.png",
+  "alt": "Desenho em pixel art de uma luz quadrada acesa, presa em cima de um monitor",
+  "lado": 180,
+  "lojas": [
+   {
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B097QZGRCQ?tag=setupbomebara-20",
+    "direto": ""
+   }
+  ],
+  "desconto": null
+ },
+ {
   "numero": 7,
   "nome": "HyperX Alloy Core RGB",
   "resumo": "Teclado com fio, completo e silencioso, no padrão brasileiro (ABNT2), pra aula, trabalho e jogo.",
