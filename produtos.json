@@ -1,5 +1,28 @@
 [
  {
+  "numero": 9,
+  "nome": "Logitech MK270",
+  "resumo": "Teclado e mouse sem fio, no padrão brasileiro (ABNT2). Um receptor USB liga os dois, a pilha.",
+  "pontos": [
+   "Eleito o melhor kit de teclado e mouse pelo TechGearLab",
+   "Mesma nota do teclado da Apple em velocidade e precisão, no teste do TechGearLab",
+   "Instalação super fácil, segundo o PC World: um receptor só no USB",
+   "Pilha de até 3 anos no teclado e 1 ano no mouse, segundo a Logitech"
+  ],
+  "img": "img/009-logitech-mk270.png",
+  "alt": "Desenho em pixel art de um teclado preto completo com um mouse preto e cinza na frente",
+  "lado": 206,
+  "lojas": [
+   {
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B074WL3VZF?tag=setupbomebara-20",
+    "direto": ""
+   }
+  ],
+  "desconto": null
+ },
+ {
   "numero": 8,
   "nome": "Logitech Litra Glow",
   "resumo": "Luz de vídeo com fio USB que prende no monitor ou no notebook, pra reunião, aula, live e gravação.",
@@ -43,12 +66,7 @@
     "direto": ""
    }
   ],
-  "desconto": {
-   "porcento": 55,
-   "historico": false,
-   "raro": false,
-   "em": "2026-12-29"
-  }
+  "desconto": null
  },
  {
   "numero": 6,
