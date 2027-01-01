@@ -1,5 +1,33 @@
 [
  {
+  "numero": 10,
+  "nome": "UGREEN Revodok 105",
+  "resumo": "Adaptador USB-C 5 em 1, com cabo. Dá uma saída HDMI, três USB comuns e a entrada do carregador. Pra usar a tela e a carga, a USB-C do notebook precisa ter vídeo e carregamento.",
+  "pontos": [
+   "Prêmio de melhor custo-benefício entre os 13 adaptadores testados pelo TechGearLab",
+   "A USB azul chegou na velocidade prometida, no teste do Mighty Gadget com um SSD",
+   "Passa até 95 watts do carregador pro notebook, segundo a UGREEN",
+   "Corpo de alumínio, com nota 8 em material e 9 em portabilidade no TechGearLab"
+  ],
+  "img": "img/010-ugreen-revodok-105.png",
+  "alt": "Desenho em pixel art de um adaptador USB-C cinza com três entradas USB, uma delas azul, ligado num notebook",
+  "lado": 206,
+  "lojas": [
+   {
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B0BR3M8XHK?tag=setupbomebara-20",
+    "direto": ""
+   }
+  ],
+  "desconto": {
+   "porcento": 16,
+   "historico": false,
+   "raro": false,
+   "em": "2027-01-01"
+  }
+ },
+ {
   "numero": 9,
   "nome": "Logitech MK270",
   "resumo": "Teclado e mouse sem fio, no padrão brasileiro (ABNT2). Funciona a pilha, e um receptor USB só liga os dois.",
