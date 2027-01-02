@@ -1,5 +1,28 @@
 [
  {
+  "numero": 11,
+  "nome": "SteelSeries QcK XXL",
+  "resumo": "Mousepad gigante de tecido, preto, com 90 por 40 cm e base de borracha. Cabe o teclado e o mouse em cima. Confira se a sua mesa tem esse espaço.",
+  "pontos": [
+   "A linha QcK é a primeira da lista de mousepads do PCGamesN",
+   "Coube um notebook de 17 polegadas e um mouse, com sobra, no teste do Windows Central",
+   "A base de borracha segurou firme na mesa, no teste do Legit Reviews",
+   "Dá pra lavar com água fria e deixar secar no ar"
+  ],
+  "img": "img/011-steelseries-qck-xxl.png",
+  "alt": "Desenho em pixel art de um mousepad preto gigante numa mesa de madeira, com um teclado e um mouse em cima",
+  "lado": 270,
+  "lojas": [
+   {
+    "loja": "Amazon",
+    "texto": "Ver na Amazon",
+    "url": "https://www.amazon.com.br/dp/B00WAA2704?tag=setupbomebara-20",
+    "direto": ""
+   }
+  ],
+  "desconto": null
+ },
+ {
   "numero": 10,
   "nome": "UGREEN Revodok 105",
   "resumo": "Adaptador USB-C 5 em 1, com cabo. Dá uma saída HDMI, três USB comuns e a entrada do carregador. Pra usar a tela e a carga, a USB-C do notebook precisa ter vídeo e carregamento.",
